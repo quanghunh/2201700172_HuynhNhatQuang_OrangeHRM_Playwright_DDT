@@ -1,0 +1,19 @@
+{
+  "validCandidates": [
+    {
+      "description": "Thêm ứng viên thành công với thông tin cơ bản",
+      "firstName": "Quang",
+      "lastName": "Huynh",
+      "email": "quang.huynh@example.com"
+    }
+  ],
+  "invalidCandidates": [
+    {
+      "description": "Thêm ứng viên thất bại do để trống Email",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "",
+      "expectedError": "Required"
+    }
+  ]
+}
